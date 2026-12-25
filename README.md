@@ -37,9 +37,6 @@ The Vivado utilisation report for `uart_top` shows:
 
 Target FPGA family: AMD/Xilinx Artix-7 (device shown in the Vivado project: `xc7a35tcpq236-1`).
 
-## Timing note
-A timing summary was generated, but no user-specified timing constraints were applied. Therefore, timing closure has not been verified.
-
 ## Tools
 - SystemVerilog
 - AMD Vivado 2026.2
